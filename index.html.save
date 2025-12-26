@@ -1,0 +1,19 @@
+d branch can be renamed via this command:
+hint: 
+hint: 	git branch -m <name>
+Initialized empty Git repository in /home/anjali/devops-git-demo/.git/
+anjali@anjali-HP-Laptop-15s-du2xxx:~/devops-git-demo$ git status
+On branch master
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+anjali@anjali-HP-Laptop-15s-du2xxx:~/devops-git-demo$ git status
+On branch master
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+anjali@anjali-HP-Laptop-15s-du2xxx:~/devops-git-demo$ git add index.html
+fatal: pathspec 'index.html' did not match any files
+anjali@anjali-HP-Laptop-15s-du2xxx:~/devops-git-demo$ 
